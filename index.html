@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#100d0d">
+  <meta name="description" content="Discover original Khmer horror stories, ghost tales, folklore and campfire legends in Khmer and English.">
+  <meta property="og:title" content="KLACH MES — Stories from the dark">
+  <meta property="og:description" content="Khmer horror stories and folklore, told in Khmer and English.">
+  <meta property="og:type" content="website">
+  <title>KLACH MES — Stories from the dark</title>
+  <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Kantumruy+Pro:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="KLACH MES home"><span class="brand-mark" aria-hidden="true">K</span><span>KLACH <b>MES</b><small>ខ្លាចមេស · STORIES FROM THE DARK</small></span></a>
+    <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false"><span></span><span></span></button>
+    <nav class="nav" aria-label="Main navigation">
+      <a href="#stories" data-i18n="navStories">Stories</a><a href="#folklore" data-i18n="navFolklore">Folklore</a><a href="#videos" data-i18n="navVideos">Videos</a><a href="#about" data-i18n="navAbout">About</a><a href="#contact" data-i18n="navContact">Contact</a>
+      <button class="language-switch" aria-label="Switch language"><span class="lang-en">EN</span><span class="lang-divider">/</span><span class="lang-km">ខ្មែរ</span></button>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="home" aria-labelledby="hero-title">
+      <div class="hero-sky" aria-hidden="true"><div class="moon"></div><div class="cloud cloud-a"></div><div class="cloud cloud-b"></div><div class="mountains"></div><div class="forest"></div><div class="house"><div class="roof"></div><div class="house-body"><i></i><i></i><i></i></div><div class="stilts"></div></div><div class="mist mist-a"></div><div class="mist mist-b"></div></div>
+      <div class="hero-content"><p class="eyebrow"><span></span><span data-i18n="heroEyebrow">CAMBODIAN HORROR & FOLKLORE</span><span></span></p><h1 id="hero-title" data-i18n="heroTitle">Some stories<br>follow you <em>home.</em></h1><p class="hero-copy" data-i18n="heroCopy">Step into the shadows of Cambodia. Listen closely — the forest remembers every name.</p><a class="button button-red" href="#stories"><span data-i18n="exploreStories">Explore the stories</span><span aria-hidden="true">↗</span></a></div>
+      <div class="hero-caption"><span>11°33′N&nbsp; 104°55′E</span><span data-i18n="heroCaption">THE NIGHT HAS A LONG MEMORY</span></div>
+      <a class="scroll-cue" href="#stories" aria-label="Scroll to stories"><span></span></a>
+    </section>
+
+    <section class="stories section-pad" id="stories">
+      <div class="section-heading"><div><p class="eyebrow"><span></span><span data-i18n="collection">THE COLLECTION</span></p><h2 data-i18n="storiesHeading">Tales from <em>the dark</em></h2><p class="section-intro" data-i18n="storiesIntro">Old whispers, new nightmares. Find a story for the hour you shouldn't be awake.</p></div><span class="section-index">01 / 04</span></div>
+      <div class="story-tools"><div class="filters" role="group" aria-label="Filter stories"><button class="filter active" data-filter="all" data-i18n="filterAll">All stories</button><button class="filter" data-filter="ghost" data-i18n="filterGhost">Ghost stories</button><button class="filter" data-filter="folklore" data-i18n="filterFolklore">Folklore</button><button class="filter" data-filter="camping" data-i18n="filterCamping">Camping</button></div><label class="search-box"><span class="sr-only" data-i18n="searchLabel">Search stories</span><input id="story-search" type="search" placeholder="Search stories…" data-i18n-placeholder="searchPlaceholder"><span aria-hidden="true">⌕</span></label></div>
+      <div class="story-grid" id="story-grid" aria-live="polite"></div><p class="empty-state" id="empty-state" hidden data-i18n="noStories">No stories found. Try another search.</p>
+    </section>
+
+    <section class="folklore-band" id="folklore"><div class="folklore-art" aria-hidden="true"><div class="folklore-moon"></div><div class="folklore-tree"></div><div class="folklore-figure">៚</div></div><div class="folklore-copy"><p class="eyebrow"><span></span><span data-i18n="folkloreEyebrow">FROM THE OLD WORLD</span></p><h2 data-i18n="folkloreTitle">Before the stories,<br>there were <em>spirits.</em></h2><p data-i18n="folkloreCopy">Meet the Neak Ta, the forest guardians, and the restless presences woven into Khmer life. These are the legends that live between the worlds.</p><a class="text-link" href="#story/forest-guardian"><span data-i18n="readLegend">Read a legend</span><span aria-hidden="true">⟶</span></a></div></section>
+
+    <section class="video-section section-pad" id="videos"><div class="section-heading"><div><p class="eyebrow"><span></span><span data-i18n="watchEyebrow">WATCH AFTER DARK</span></p><h2 data-i18n="videosHeading">Stories in <em>the shadows</em></h2><p class="section-intro" data-i18n="videosIntro">Gather close. The telling is only half the terror.</p></div><span class="section-index">02 / 04</span></div><div class="video-frame"><iframe src="https://www.youtube-nocookie.com/embed?listType=search&amp;list=Khmer%20horror%20stories" title="Khmer horror stories on YouTube" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe><div class="video-overlay"><span class="play-mark" aria-hidden="true">▶</span><p data-i18n="videoCaption">THE CAMPFIRE IS STILL WARM</p></div></div><p class="video-note" data-i18n="videoNote">If the player is unavailable, visit our <a href="https://www.youtube.com/results?search_query=Khmer+horror+stories" target="_blank" rel="noopener noreferrer">YouTube story shelf ↗</a>.</p></section>
+
+    <section class="about-section" id="about"><div class="about-number">03</div><div class="about-content"><p class="eyebrow"><span></span><span data-i18n="aboutEyebrow">WHY WE TELL THEM</span></p><h2 data-i18n="aboutTitle">A little fear<br>keeps us <em>close.</em></h2><p data-i18n="aboutCopy">KLACH MES is an independent storytelling project honoring Cambodia’s rich oral traditions. We gather the whispers passed from one generation to the next — and tell a few new ones beneath the same old moon.</p><p class="khmer-note" lang="km">រឿងខ្លះ គួរតែស្តាប់ជាមួយគ្នា។</p><a class="button button-outline" href="#contact"><span data-i18n="shareStory">Share your story</span><span aria-hidden="true">↗</span></a></div><div class="about-seal" aria-hidden="true"><span>KHMER<br>TALES</span><b>ខ</b></div></section>
+
+    <section class="contact-section section-pad" id="contact"><div><p class="eyebrow"><span></span><span data-i18n="contactEyebrow">THE DOOR IS OPEN</span></p><h2 data-i18n="contactTitle">Have a story<br>to <em>tell?</em></h2><p data-i18n="contactCopy">A family legend, a strange night in the forest, a name you still won't say out loud — we’re listening.</p><a class="button button-red" href="mailto:hello@klachmes.com?subject=A%20story%20for%20KLACH%20MES"><span data-i18n="getInTouch">Get in touch</span><span aria-hidden="true">↗</span></a></div><div class="contact-side"><div class="contact-rule"></div><a href="https://www.youtube.com/results?search_query=Khmer+horror+stories" target="_blank" rel="noopener noreferrer">YOUTUBE <span>↗</span></a><a href="https://www.facebook.com/search/top?q=khmer%20horror%20stories" target="_blank" rel="noopener noreferrer">FACEBOOK <span>↗</span></a><a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer">INSTAGRAM <span>↗</span></a></div></section>
+    <section class="story-reader" id="story-reader" hidden aria-live="polite"></section>
+  </main>
+  <footer class="site-footer"><a class="brand footer-brand" href="#home"><span class="brand-mark" aria-hidden="true">K</span><span>KLACH <b>MES</b><small>ខ្លាចមេស · STORIES FROM THE DARK</small></span></a><span data-i18n="footerNote">Made beneath the Cambodian moon.</span><span>© <span id="year"></span> KLACH MES</span></footer>
+</body>
+</html>
