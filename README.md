@@ -1,20 +1,19 @@
-# KLACH MES — ខ្លាចមេស
+# ខ្លាចមេស
 
-A responsive bilingual Khmer horror and folklore storytelling website built with HTML, CSS, and vanilla JavaScript.
+គេហទំព័រនិទានរឿងខ្មោច និងរឿងព្រេងខ្មែរ ដែលបង្កើតដោយ HTML, CSS និង JavaScript សុទ្ធ។
 
-## Run on Windows 11
+## របៀបបើកនៅលើ Windows 11
 
-1. Open the `Klch-mes` folder in File Explorer.
-2. Double-click `index.html` to open the site in your browser.
+1. បើកថត `Klch-mes` ក្នុង File Explorer។
+2. ចុចពីរដងលើ `index.html` ដើម្បីបើកគេហទំព័រក្នុងកម្មវិធីរុករក។
 
-For a local HTTP server, open PowerShell in this folder and run `py -m http.server 8000`, then visit `http://localhost:8000`. Press Ctrl+C in PowerShell to stop the server.
+បើចង់បើកតាមម៉ាស៊ីនបម្រើក្នុងម៉ាស៊ីនខ្លួនឯង សូមបើក PowerShell នៅក្នុងថតគម្រោង រួចវាយ `py -m http.server 8000`។ បន្ទាប់មកបើក `http://localhost:8000`។ ចុច Ctrl+C ក្នុង PowerShell ដើម្បីបិទម៉ាស៊ីនបម្រើ។
 
-The site has no build step or package dependencies. Google Fonts and the YouTube embed need an internet connection; the rest of the experience runs locally.
+គម្រោងនេះមិនត្រូវការការដំឡើងកញ្ចប់ ឬដំណើរការសាងសង់ទេ។ ពុម្ពអក្សរ Google និងវីដេអូ YouTube ត្រូវការអ៊ីនធឺណិត។
 
-## Project files
+## ឯកសារក្នុងគម្រោង
 
-- `index.html` — page structure, SEO and social metadata, navigation, sections, and embedded video.
-- `style.css` — responsive layout, CSS illustrated horror scenes, and motion effects.
-- `script.js` — original bilingual story content, language switcher, search, category filters, and story reader.
-- `assets/images/favicon.svg` — custom site icon.
-- `sad.py` — existing empty file found in the project; left as-is.
+- `index.html` — រចនាសម្ព័ន្ធទំព័រ ម៉ឺនុយ និងព័ត៌មានសម្រាប់ម៉ាស៊ីនស្វែងរក។
+- `style.css` — រូបរាងបែបភាពយន្តរន្ធត់ និងការបង្ហាញសមស្របតាមទំហំអេក្រង់។
+- `script.js` — រឿងនិទានជាភាសាខ្មែរ ការស្វែងរក ការច្រោះប្រភេទ និងទំព័រអានរឿង។
+- `assets/images/favicon.svg` — រូបតំណាងគេហទំព័រ។
