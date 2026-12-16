@@ -76,8 +76,8 @@ function renderStories() {
 
   $('#story-grid').innerHTML = visibleStories.map(story => `
     <article class="story-card">
-      <a href="#story/${story.id}" aria-label="អានរឿង៖ ${escapeHtml(story.title)}">
-        <div class="story-art art-${story.art}" aria-hidden="true"></div>
+      <a href="stories/${story.id}.html" aria-label="អានរឿង៖ ${escapeHtml(story.title)}">
+        <div class="story-art art-${story.art}" role="img" aria-label="រូបគំនូរបរិយាកាសរឿង៖ ${escapeHtml(story.title)}"></div>
         <div class="story-card-body">
           <div class="story-meta"><span>${categoryNames[story.category]}</span><span>${story.minutes} នាទី</span></div>
           <h3>${escapeHtml(story.title)}</h3>
