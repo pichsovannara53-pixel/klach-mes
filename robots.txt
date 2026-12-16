@@ -1,0 +1,6 @@
+# ឯកសារនេះជាការកំណត់សម្រាប់ GitHub Pages project site នៅ /klach-mes/ ប៉ុណ្ណោះ។
+# វាមិនមែនជា robots.txt នៅឫស host github.io ហើយមិនគ្រប់គ្រងគេហទំព័រទាំងមូលលើ host នោះទេ។
+User-agent: *
+Allow: /
+
+Sitemap: https://pichsovannara53-pixel.github.io/klach-mes/sitemap.xml
